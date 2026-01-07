@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>aziz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            font-family:'Poppins', sans-serif;
+            background:#0f172a;
+            color:#fff;
+            line-height:1.6;
+        }
+        header{
+            height:100vh;
+            background:linear-gradient(120deg,#2563eb,#9333ea);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            padding:20px;
+        }
+        header h1{
+            font-size:3rem;
+            margin-bottom:15px;
+        }
+        header p{
+            max-width:600px;
+            margin:0 auto 25px;
+            font-size:1.1rem;
+        }
+        .btn{
+            display:inline-block;
+            padding:14px 30px;
+            background:#fff;
+            color:#111827;
+            border-radius:30px;
+            text-decoration:none;
+            font-weight:600;
+            transition:0.3s;
+        }
+        .btn:hover{
+            transform:translateY(-4px);
+            background:#e5e7eb;
+        }
+        section{
+            padding:80px 10%;
+        }
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:30px;
+        }
+        .card{
+            background:#1e293b;
+            padding:30px;
+            border-radius:20px;
+            transition:0.3s;
+        }
+        .card:hover{
+            transform:translateY(-8px);
+            background:#334155;
+        }
+        .card h3{
+            margin-bottom:10px;
+        }
+        .about{
+            background:#020617;
+            border-radius:30px;
+        }
+        footer{
+            text-align:center;
+            padding:25px;
+            background:#020617;
+            font-size:0.9rem;
+            color:#94a3b8;
+        }
+        @media(max-width:768px){
+            header h1{font-size:2.2rem;}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>azizdi sayti 🚀</h1>
+        <p>Bu sayt HTML va CSS yordamida yaratilgan. Minimal dizayn, tez va chiroyli ko‘rinish.</p>
+        <a href="#features" class="btn">man haqimda malumot</a>
+    </div>
+</header>
+
+<section id="features">
+    <h2 style="text-align:center;margin-bottom:50px;">Imkoniyatlar</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>⚡ Tez ishlash</h3>
+            <p>Yengil kod va optimallashtirilgan dizayn.</p>
+        </div>
+        <div class="card">
+            <h3>🎨 Chiroyli dizayn</h3>
+            <p>Zamonaviy ranglar va yumaloq shakllar.</p>
+        </div>
+        <div class="card">
+            <h3>📱 Responsive</h3>
+            <p>Telefon, planshet va kompyuterga mos.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <h2 style="text-align:center;margin-bottom:30px;">Biz haqimizda</h2>
+    <p style="max-width:800px;margin:auto;text-align:center;">
+        Ushbu loyiha o‘rganish uchun ideal. Siz uni o‘zgartirib, o‘zingizning shaxsiy saytingizga aylantirishingiz mumkin.
+    </p>
+</section>
+
+<footer>
+    © 2026 | Zor Sayt. Barcha huquqlar himoyalangan.
+</footer>
+
+</body>
+</html>
